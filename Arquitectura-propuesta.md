@@ -1,6 +1,7 @@
 ## Arquitectura propuesta.
 
 La arquitectura propuesta para el proyecto de analítica de datos es la que ofrece el proveedor Microsoft [1]
+
 ![texto](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/data/images/enterprise-bi-adf.png "")
 
 ## Detalle de los componentes.
@@ -12,7 +13,13 @@ En esta arquitectura se encastran diferenciadas las capas de una arquitectura pa
 *  **Análisis**.  Con **Azure analysis services** se provee un modelamiento a los datos, en el cual se construye un cubo propio u orientado para explotación de información.
 * **Visualización**. Es una suite de herramientas analíticas para analizar o descubrir la información. Esta se realiza con el componente de **Power BI** 
  
-### Arquitectura propuesta.
+### Componente de orquestacion.
+
+A traves del producto de DataFactory, permite la orquestacion de la bodega de datos con el uso de los Pipeline, con el cual se puede orquestar la ingesta, transporte, trasformacion, carga y ejecucion de los cubos.
+
+![](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/data/images/adf-pipeline.png)
+
+Adicional a ello, perite a travez de las ELT realizar cargas incrementales y supervisadas, llevando a la bodega de datos solo la data que ha cambiado en el origen.  
 
 
 [[1] Data warehousing Arquitectura Azure ](https://docs.microsoft.com/en-us/azure/architecture/data-guide/relational-data/data-warehousing%20%20%20)
