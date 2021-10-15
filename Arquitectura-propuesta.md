@@ -3,11 +3,12 @@
 La arquitectura propuesta para el proyecto de analítica de datos es la que ofrece el proveedor Microsoft [1]
 ![texto](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/data/images/enterprise-bi-adf.png "")
 
-En esta arquitectura se encustran diferenciadas las capas de una arquitectura para un proyecto de analitica de datos. 
-* **Ingesta de datos**. La cual permite conexión y trasporte de datos a un area de stagging con el producto **Blob storage**
-* **Trasformación de datos**. La cual realiza limpieza y normalizacion de datos provenientes de las fuentes; una vez tratada es transportada al data stoge, este tratamiento y transporte de datos se realiza en el producto **Data Factory**
-* **Bodega de datos**. A traves del producto **Azure Synapse** almacena los datos ya trasformados, con caracteristicas propias para consulta analisis, permitiendo un mejor desempeño; esto se logra a traves de los data marts que ya tiene las reglas propias del negocio.
-*  **analisis**. 
+En esta arquitectura se encastran diferenciadas las capas de una arquitectura para un proyecto de analítica de datos. 
+* **Ingesta de datos**. La cual permite conexión y trasporte de datos a un área de stagging con el producto **Blob storage**
+* **Trasformación de datos**. La cual realiza limpieza y normalización de datos provenientes de las fuentes; una vez tratada es transportada al data storage, este tratamiento y transporte de datos se realiza en el producto **Data Factory**
+* **Bodega de datos**. A través del producto **Azure Synapse** almacena los datos ya trasformados, con características propias para consulta análisis, permitiendo un mejor desempeño; esto se logra a través de los data marts que ya tiene las reglas propias del negocio.
+*  **análisis**.  Con **Azure analysis services** se provee un modelamiento a los datos, en el cual se construye un cubo propio u orientado para explotación de información.
+* **visualización**. Es una suite de herramientas analíticas para analizar o descubrir la información.   
 
 
 
