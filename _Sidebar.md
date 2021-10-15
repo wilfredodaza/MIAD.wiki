@@ -1,6 +1,6 @@
 ### bloque ejempo
 
-* [ejemplo de espacio] (Objetivo)
+* [ejemplo de espacio] (https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
 -----------
 ### bloque ejemplo 2
 
