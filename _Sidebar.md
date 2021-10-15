@@ -1,6 +1,6 @@
 ### Menú
 -----------
-* [Objetivos](https://github.com/wilfredodaza/MIAD/wiki/Introduccion)
+* [Introducción](https://github.com/wilfredodaza/MIAD/wiki/Introduccion)
 
 * [Caracteristicas generales de la arquitectura](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
 
