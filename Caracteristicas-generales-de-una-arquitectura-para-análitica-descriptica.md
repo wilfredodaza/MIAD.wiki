@@ -2,7 +2,7 @@
 
 Las caracteristicas que tiene un proyecto de análitica de datos son los siguientes:
 
-![texto](https://ars.els-cdn.com/content/image/3-s2.0-B9780128025109000015-f01-04-9780128025109.jpg"Logo Title Text 1")
+![texto](https://ars.els-cdn.com/content/image/3-s2.0-B9780128025109000015-f01-04-9780128025109.jpg "Logo Title Text 1")
 
 
 
