@@ -1,8 +1,8 @@
 ### Caracteristicas generales de la arquitectura de un proyecto de análitica descriptiva 1.0.
 
-Las caracteristicas que tiene un proyecto de análitica de datos son los siguientes:
+Las caracteristicas que tiene un proyecto de análitica de datos son los siguientes, basado en la lectura ""Building a Scalable Datawarehouse. Dan Lindstet":
 
-![texto](https://ars.els-cdn.com/content/image/3-s2.0-B9780128025109000015-f01-04-9780128025109.jpg "Logo Title Text 1")
+![texto](https://ars.els-cdn.com/content/image/3-s2.0-B9780128025109000015-f01-04-9780128025109.jpg "Building a Scalable Datawarehouse. Dan Lindstet. Figure 1.4")
 
 
 
