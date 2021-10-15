@@ -1,7 +1,9 @@
 ### Menú
-
+-----------
 * [Objetivos](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
 -----------
-### bloque ejemplo 2
-
-* ejemplo 2 de espacio
+* [Objetivos](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
+-----------
+* [Objetivos](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
+-----------
+* [Objetivos](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
