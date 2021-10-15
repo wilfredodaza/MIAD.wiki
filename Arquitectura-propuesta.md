@@ -7,8 +7,8 @@ En esta arquitectura se encastran diferenciadas las capas de una arquitectura pa
 * **Ingesta de datos**. La cual permite conexión y trasporte de datos a un área de stagging con el producto **Blob storage**
 * **Trasformación de datos**. La cual realiza limpieza y normalización de datos provenientes de las fuentes; una vez tratada es transportada al data storage, este tratamiento y transporte de datos se realiza en el producto **Data Factory**
 * **Bodega de datos**. A través del producto **Azure Synapse** almacena los datos ya trasformados, con características propias para consulta análisis, permitiendo un mejor desempeño; esto se logra a través de los data marts que ya tiene las reglas propias del negocio.
-*  **análisis**.  Con **Azure analysis services** se provee un modelamiento a los datos, en el cual se construye un cubo propio u orientado para explotación de información.
-* **visualización**. Es una suite de herramientas analíticas para analizar o descubrir la información.   
+*  **Análisis**.  Con **Azure analysis services** se provee un modelamiento a los datos, en el cual se construye un cubo propio u orientado para explotación de información.
+* **Visualización**. Es una suite de herramientas analíticas para analizar o descubrir la información.   
 
 
 
