@@ -1,6 +1,6 @@
 ### bloque ejempo
 
-* ejemplo de espacio
+* ejemplo de espacio (Objetivo)
 -----------
 ### bloque ejemplo 2
 
