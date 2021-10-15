@@ -7,4 +7,4 @@
 * [Diagrama Arquitectura propuesta](https://github.com/wilfredodaza/MIAD/wiki/Arquitectura-propuesta)
 
 
-* [Conclusiones](https://github.com/wilfredodaza/MIAD/wiki/Objetivo)
+* [Conclusiones](https://github.com/wilfredodaza/MIAD/wiki/Conclusiones)
