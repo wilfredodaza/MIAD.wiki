@@ -9,6 +9,8 @@ Tambien pueden ser de tipo semi estructurado o estructurado, como archivos de te
 
 ### 2. Ingesta y almacenamiento de datos
 
-Antes de realiar un almacenmiento de datos es hace necesario una ingesta, la cual consite en conectarse a las diferntes fuentes, y transportarlas al un area de stagging que permita una forma mas facil de tratar o transformar los datos.
+Antes de realizar un almacenamiento de datos es hace necesario una ingesta, la cual consite en conectarse a las diferntes fuentes, y transportarlas al un area de stagging que permita una forma mas facil de tratar o transformar los datos.
 
-### 3. reporting y analysis
+### 3. Reporting y analisis
+
+En este lugar se construyen los modelos o cubos, donde se aplican las reglas de negocio para luego ser expuestas en herramientas de visualizacion com o tableau para su analisis.
