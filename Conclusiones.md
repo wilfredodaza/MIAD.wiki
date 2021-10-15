@@ -10,4 +10,4 @@ Las arquitecturas propuestas tienen todas puntos de vista de implementación, co
 
 ## 3. Reflexión
 
-A pesar que las metodologias tradicionales como  las mensionadas de Kimball y Immnon son las mas comunes, llama la atención la propuesta por Linstet, donde me atreveria a decir que mezcla lo mejor de las dos tradicionales y a su vez resuelve la problematica de los dos, haciendo un modelo de implementacion en corto tiempo (ventaja kimball) y robusta y eficiente (Immon)
+A pesar que las metodologias tradicionales como  las mensionadas de Kimball y Immnon son las mas comunes, llama la atención la propuesta por Linstet con DataValut 2.0, donde me atreveria a decir que mezcla lo mejor de las dos tradicionales y a su vez resuelve la problematica de los dos, haciendo un modelo de implementacion en corto tiempo (ventaja kimball) y robusta y eficiente (Immon)
